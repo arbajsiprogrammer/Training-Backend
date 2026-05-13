@@ -1,0 +1,19 @@
+{
+  "name": "01-data-validator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "joi": "^18.2.1",
+    "nodemon": "^3.1.14",
+    "prompt-sync": "^4.2.0",
+    "winston": "^3.19.0"
+  }
+}

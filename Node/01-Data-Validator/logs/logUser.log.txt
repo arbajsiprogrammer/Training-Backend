@@ -1,0 +1,20 @@
+[2026-05-12 11:05:74] : INFO : success...undefined
+[2026-05-12 11:05:74] : INFO : success...[object Object]
+[2026-05-12 12:05:36] : ERROR : result is not defined
+[2026-05-12 12:05:22] : ERROR : logger.status is not a function
+[2026-05-12 12:05:97] : INFO : [object Object]
+[2026-05-12 12:05:77] : ERROR : "\"name\" is not allowed to be empty"
+[2026-05-12 12:05:80] : ERROR : "\"name\" is not allowed to be empty"
+[2026-05-12 12:05:80] : INFO : {"name":"Arbaj","email":"arbaj123@gmail.com","password":"abcXyz789"}
+[2026-05-12 12:05:93] : INFO : Success...undefined
+[2026-05-12 12:05:69] : INFO : Success...undefined
+[2026-05-12 12:05:61] : INFO : Success...undefined
+[2026-05-12 12:05:95] : INFO : Success...undefined
+[2026-05-12 12:05:85] : ERROR : Validation Error..."\"name\" is not allowed to be empty"
+[2026-05-12 12:05:02] : INFO : Success...{"name":"ARbaj","email":"arbaj123@gmail.com","password":"abcxyz123"}
+[2026-05-12 12:05:05] : ERROR : Validation Error..."\"name\" is not allowed to be empty"
+[2026-05-12 13:05:55] : ERROR : Validation Error..."\"name\" is not allowed to be empty"
+[2026-05-12 13:05:92] : ERROR : result is not defined
+[2026-05-12 13:05:46] : ERROR : result is not defined
+[2026-05-12 13:05:42] : ERROR : Validation Error..."\"name\" is not allowed to be empty"
+[2026-05-12 13:05:01] : ERROR : Validation Error..."\"name\" is not allowed to be empty"

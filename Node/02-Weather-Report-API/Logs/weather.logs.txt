@@ -1,0 +1,19 @@
+
+[2026-05-12 17:05:32] : INFO : success
+[2026-05-12 17:05:21] : INFO : success
+undefined
+undefined
+undefined
+[2026-05-12 17:05:77] : INFO : success
+[2026-05-12 17:05:67] : [32MINFO[39M : success
+[2026-05-12 17:05:45] : INFO : success
+[2026-05-12 17:05:84] : INFO : success
+[2026-05-12 17:05:47] : INFO : success
+[2026-05-12 17:05:64] : INFO : success
+[2026-05-12 17:05:73] : INFO : weather data fetched for city: usa
+[2026-05-12 18:05:36] : INFO : weather data fetched for city: usa
+[2026-05-12 18:05:91] : ERROR : Request failed with status code 404
+[2026-05-12 18:05:06] : INFO : weather data fetched for city: usa
+[2026-05-12 18:05:74] : INFO : weather data fetched for city: usa
+[2026-05-12 18:05:67] : INFO : weather data fetched for city: usa
+[2026-05-12 18:05:86] : INFO : weather data fetched for city: pune
